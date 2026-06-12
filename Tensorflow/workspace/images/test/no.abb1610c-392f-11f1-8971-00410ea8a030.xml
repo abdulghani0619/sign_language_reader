@@ -1,0 +1,26 @@
+<annotation>
+	<folder>collectedimages</folder>
+	<filename>no.abb1610c-392f-11f1-8971-00410ea8a030.jpg</filename>
+	<path>C:\signlanguagereader\RealTimeObjectDetection\Tensorflow\workspace\images\collectedimages\no.abb1610c-392f-11f1-8971-00410ea8a030.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>480</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>no</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>104</xmin>
+			<ymin>253</ymin>
+			<xmax>296</xmax>
+			<ymax>409</ymax>
+		</bndbox>
+	</object>
+</annotation>
